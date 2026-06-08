@@ -1,0 +1,8 @@
+risk:
+  max_order_notional: 100000.0
+  max_position_notional: 250000.0
+  max_gross_exposure: 1.5
+  max_net_exposure: 1.0
+  max_leverage: 1.5
+  kill_switch_enabled: false
+

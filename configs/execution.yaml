@@ -1,0 +1,8 @@
+execution:
+  fill_model: next_bar_open
+  commission_model: bps
+  commission_bps: 1.0
+  slippage_model: fixed_bps
+  slippage_bps: 2.0
+  latency_ms: 0
+

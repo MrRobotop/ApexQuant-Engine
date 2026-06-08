@@ -1,0 +1,19 @@
+run:
+  mode: backtest
+  seed: 42
+  synthetic_data: true
+
+data:
+  scenario: equity_daily
+  input_path: data/synthetic/prices.csv
+
+portfolio:
+  initial_cash: 1000000.0
+  base_currency: USD
+
+execution:
+  config_path: configs/execution.yaml
+
+risk:
+  config_path: configs/risk.yaml
+

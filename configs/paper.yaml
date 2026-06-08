@@ -1,0 +1,12 @@
+paper:
+  mode: simulated
+  seed: 42
+  duration_seconds: 60
+  data_scenario: equity_daily
+
+execution:
+  config_path: configs/execution.yaml
+
+risk:
+  config_path: configs/risk.yaml
+

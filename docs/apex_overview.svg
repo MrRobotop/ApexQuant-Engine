@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Apex Trading Engine Overview</title>
+  <desc id="desc">A simple diagram showing the deterministic research flow from synthetic data to reports.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0b1020; }
+      .panel { fill: #111933; stroke: #30406b; stroke-width: 2; rx: 18; }
+      .accent { fill: #22c55e; }
+      .muted { fill: #9fb0d0; font: 500 20px Arial, sans-serif; }
+      .title { fill: #f8fafc; font: 700 36px Arial, sans-serif; }
+      .label { fill: #f8fafc; font: 700 22px Arial, sans-serif; }
+      .small { fill: #c7d2fe; font: 500 16px Arial, sans-serif; }
+      .arrow { stroke: #7dd3fc; stroke-width: 5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#7dd3fc" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="420" rx="24" />
+  <text class="title" x="60" y="70">Apex Trading Engine</text>
+  <text class="muted" x="60" y="110">Deterministic synthetic research, backtesting, risk checks, execution simulation, and artifact-backed inspection.</text>
+
+  <rect class="panel" x="60" y="160" width="220" height="150" rx="18" />
+  <rect class="panel" x="340" y="160" width="220" height="150" rx="18" />
+  <rect class="panel" x="620" y="160" width="220" height="150" rx="18" />
+  <rect class="panel" x="900" y="160" width="240" height="150" rx="18" />
+
+  <text class="label" x="90" y="205">Synthetic Data</text>
+  <text class="small" x="90" y="240">Seeded OHLCV</text>
+  <text class="small" x="90" y="265">No paid data</text>
+
+  <text class="label" x="370" y="205">Strategies</text>
+  <text class="small" x="370" y="240">Mean reversion</text>
+  <text class="small" x="370" y="265">Momentum, pairs</text>
+
+  <text class="label" x="650" y="205">Risk + OMS</text>
+  <text class="small" x="650" y="240">Pre-trade checks</text>
+  <text class="small" x="650" y="265">Auditable lifecycle</text>
+
+  <text class="label" x="930" y="205">Artifacts</text>
+  <text class="small" x="930" y="240">Reports</text>
+  <text class="small" x="930" y="265">Dashboard + API</text>
+
+  <path class="arrow" d="M280 235 L340 235" />
+  <path class="arrow" d="M560 235 L620 235" />
+  <path class="arrow" d="M840 235 L900 235" />
+
+  <circle class="accent" cx="110" cy="350" r="6" />
+  <text class="small" x="125" y="356">Deterministic by default</text>
+  <circle class="accent" cx="350" cy="350" r="6" />
+  <text class="small" x="365" y="356">No broker credentials</text>
+  <circle class="accent" cx="620" cy="350" r="6" />
+  <text class="small" x="635" y="356">Risk before execution</text>
+  <circle class="accent" cx="900" cy="350" r="6" />
+  <text class="small" x="915" y="356">Inspect saved runs locally</text>
+</svg>
