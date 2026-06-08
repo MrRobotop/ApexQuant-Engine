@@ -1,5 +1,6 @@
 # Apex Trading Engine
 
+[![CI](https://github.com/MrRobotop/ApexQuant-Engine/actions/workflows/ci.yml/badge.svg)](https://github.com/MrRobotop/ApexQuant-Engine/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-stable-000000?logo=rust&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=.net&logoColor=white)
